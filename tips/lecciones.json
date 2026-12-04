@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "where-do-you-live",
+  "titulo": "Where do you live?",
+  "serie": "No digas...Di...",
+  "descripcion": "Las preguntas con what, where, when, why y how llevan un orden fijo: palabra WH, auxiliar, sujeto y verbo.",
+  "fecha": "2026-12-03"
+ },
+ {
+  "slug": "do-does-did",
+  "titulo": "Do, does y did",
+  "serie": "Beginner Tips",
+  "descripcion": "Do, does y did son el ayudante de las preguntas y las negaciones: cargan el tiempo y la persona.",
+  "fecha": "2026-12-03"
+ },
+ {
+  "slug": "she-works",
+  "titulo": "She work o She works",
+  "serie": "No digas...Di...",
+  "descripcion": "Con he, she e it, el verbo en presente lleva una S. Algunos verbos cambian un poco más.",
+  "fecha": "2026-12-03"
+ }
+]
