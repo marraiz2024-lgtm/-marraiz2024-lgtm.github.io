@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Say o Tell · MMercedesEnglish</title><meta name="description" content="Las dos se traducen como «decir». Con say hablas de las palabras; con tell, de la persona que las recibe.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Say o Tell · MMercedesEnglish"><meta property="og:description" content="Las dos se traducen como «decir». Con say hablas de las palabras; con tell, de la persona que las recibe."><meta property="og:image" content="reel.jpg">
+<style>
+@font-face{font-family:"Big Shoulders";src:url("../../assets/fonts/BigShoulders-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("../../assets/fonts/WorkSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("../../assets/fonts/WorkSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Lora";src:url("../../assets/fonts/Lora-Italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Nothing You Could Do";src:url("../_fuentes/NothingYouCouldDo-Regular.ttf") format("truetype");font-display:swap}
+:root{--navy:#0D1B3E;--yellow:#FFD23F;--cream:#FFFBF0;--bg:#FFFBF0;--fg:#0D1B3E;--muted:#4A5573;--card:#FFFFFF;--line:#D9D4C3;--red:#CD2823;--green:#1E9650;
+--display:"Big Shoulders","Arial Narrow",Impact,sans-serif;--body:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--italic:"Lora",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0D1B3E;--fg:#FFFBF0;--muted:#B8BFD3;--card:#15264F;--line:#2A3B66;color-scheme:dark}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.95;text-transform:uppercase;text-wrap:balance;margin:0}
+.mark{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);padding:0 .08em}
+.en{font-family:var(--italic);font-style:italic}
+a{color:inherit}
+.brand{display:flex;align-items:center;gap:.6rem;padding-block:1rem;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.badge{width:2.4rem;height:2.4rem;border-radius:50%;background:var(--yellow);color:var(--navy);display:grid;place-items:center;font-family:var(--display);font-size:1.15rem;letter-spacing:0;border:2px solid var(--navy);flex:none}
+.top{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.top .pill{margin-left:auto;border:1.5px solid var(--fg);border-radius:999px;padding:.2rem .7rem;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center;padding-block:1.5rem 3rem}.hero>div{min-width:0}
+.hero h1{font-size:clamp(3rem,9vw,6.2rem)}.lede{font-size:1.2rem;max-width:34ch;margin:1.2rem 0 0}
+.phone{justify-self:center;width:min(260px,100%);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:6px solid var(--navy);background:var(--navy)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding-block:2rem 3rem;border-top:2px solid var(--fg)}
+.steps{min-width:0}.step{min-height:72vh;display:flex;flex-direction:column;justify-content:center;gap:.8rem;padding-block:2rem;opacity:.45;transition:opacity .35s}
+.step.on{opacity:1}.kicker{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.step h2{font-size:clamp(2.3rem,6vw,3.6rem)}.step p{margin:0;max-width:38ch}
+.listen{align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;font:inherit;font-weight:700;font-size:.9rem;background:none;color:var(--fg);border:2px solid var(--fg);border-radius:999px;padding:.35rem .9rem;cursor:pointer}
+.listen:focus-visible,.opt:focus-visible,.cta:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.stage-col{min-width:0}.stage{position:sticky;top:calc(env(safe-area-inset-top,0px) + 1.2rem);min-height:24rem;display:grid;place-items:center}
+.card{width:100%;border-radius:18px;padding:1.4rem 1.2rem;background:#fff;color:var(--navy);border:3px solid var(--navy);text-align:center;animation:rise .55s cubic-bezier(.3,.7,.2,1)}
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.card .lab{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#56607A}
+.card .big{font-family:var(--display);font-size:3.2rem;line-height:1;text-transform:uppercase;margin:.3rem 0}
+.card .sent{font-family:var(--italic);font-style:italic;font-size:1.45rem;margin:.6rem 0}
+.card .tr{color:#56607A;font-size:.95rem}
+.card.navy{background:var(--navy);color:var(--cream);border-color:var(--navy)}.card.navy .lab{color:var(--yellow)}
+.card.no{border-color:var(--red)}.card.no .tag{color:var(--red)}.card.si{border-color:var(--green)}.card.si .tag{color:var(--green)}
+.tag{font-family:var(--display);font-size:2rem;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.strike{position:relative}.strike::after{content:"";position:absolute;left:-4px;right:-4px;top:55%;height:3px;background:var(--red);transform-origin:left;transform:scaleX(0);animation:draw .5s .5s forwards}
+.hl{background:linear-gradient(var(--yellow),var(--yellow)) no-repeat 0 85%/0% 45%;animation:hl .5s .5s forwards}
+@keyframes draw{to{transform:scaleX(1)}}@keyframes hl{to{background-size:100% 45%}}
+.card.tip{background:var(--yellow);border-color:var(--yellow);transform:rotate(-1deg)}
+.hand{font-family:"Nothing You Could Do","Segoe Print","Bradley Hand",cursive;font-size:1.4rem}
+.pairs{display:grid;grid-template-columns:auto auto;gap:.3rem 1rem;justify-content:center;align-items:baseline;margin-top:.4rem}.pairs b{font-family:var(--display);font-size:1.8rem;text-transform:uppercase}
+.dir svg{width:100%;height:auto;display:block;margin-top:.5rem}.dir circle{fill:var(--cream);stroke:var(--navy);stroke-width:3}.dir text{font-family:var(--display);font-size:22px;fill:var(--navy);text-anchor:middle}
+.dir .obj{animation:none}.dir.tu .obj{animation:toTu 1s .4s cubic-bezier(.6,.05,.3,1) forwards}.dir.otra .obj{animation:toOt 1s .4s cubic-bezier(.6,.05,.3,1) forwards}
+@keyframes toTu{from{transform:translateX(70px)}to{transform:translateX(-70px)}}@keyframes toOt{from{transform:translateX(-70px)}to{transform:translateX(70px)}}
+.dir.tu .obj{transform:translateX(70px)}.dir.otra .obj{transform:translateX(-70px)}
+section.more{padding-block:2.5rem;border-top:2px solid var(--fg)}section.more h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem}
+.ex{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}.ex li{border-left:4px solid var(--yellow);padding:.2rem 0 .2rem .9rem}.ex .en{font-size:1.3rem;display:block}.ex small{color:var(--muted);font-size:.95rem;display:block}.ex .listen{margin-top:.45rem;font-size:.82rem;padding:.25rem .75rem}
+.pick{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;max-width:760px}.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;display:grid;gap:.6rem}
+.pick .fr{font-size:1.15rem;font-weight:600}.pick .gap{display:inline-block;min-width:4.2em;border-bottom:3px solid var(--fg);text-align:center;font-family:var(--italic);font-style:italic}
+.pick .ops{display:flex;gap:.6rem;flex-wrap:wrap}.pick .opt{min-height:2.8rem;min-width:6.5rem;text-align:center;text-transform:uppercase;font-weight:700;letter-spacing:.03em}
+.pick .opt.mal{border-style:dashed;opacity:.55;cursor:default}.pick .res{font-weight:700;min-height:1.2em;margin:0}.pick .res.si{color:var(--green)}.pick .res.no{color:var(--red)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;max-width:760px}.col{display:grid;gap:.6rem;min-width:0}
+.opt{font:inherit;text-align:left;padding:.75rem .9rem;border-radius:12px;border:2px solid var(--fg);background:var(--card);color:var(--fg);cursor:pointer;min-height:3.2rem}
+.opt.en{font-family:var(--italic);font-style:italic}.opt.sel{outline:3px solid var(--yellow);outline-offset:1px}.opt.done{background:var(--navy);color:var(--cream);border-color:var(--navy);cursor:default}
+.status{margin-top:.8rem;font-weight:700;min-height:1.6rem}
+.invite{background:var(--navy);color:var(--cream);border-radius:20px;padding:1.6rem 1.4rem;display:grid;gap:.8rem;margin-block:2.5rem}
+.invite h2{font-size:clamp(2rem,5vw,3rem);line-height:1.05}.invite p{margin:0;max-width:44ch}
+.cta{justify-self:start;background:var(--yellow);color:var(--navy);font-weight:700;text-decoration:none;border-radius:999px;padding:.7rem 1.3rem}
+footer{border-top:2px solid var(--fg);padding-block:1.4rem}footer .tl{font-family:var(--display);font-size:1.5rem;text-transform:uppercase}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:1.6rem}.phone{width:min(220px,70%)}
+.story{grid-template-columns:1fr;gap:0}.stage-col{order:-1;position:sticky;top:0;z-index:2;background:var(--bg);padding-block:.5rem}
+.stage{position:static;min-height:0}.card{padding:.9rem .8rem}.card .big{font-size:2.3rem}.card .sent{font-size:1.15rem;margin:.3rem 0}.step{min-height:62vh}.match{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}}
+
+.ill{background:#fff;border:3px solid var(--navy);border-radius:18px;display:grid;place-items:center;padding:.6rem;color:var(--navy)}
+.ill svg{width:100%;height:auto;max-height:150px;display:block}
+.pop{animation:pop 2.4s ease-in-out infinite;transform-origin:96px 76px}@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.flecha{animation:flecha 1.6s ease-in-out infinite}@keyframes flecha{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+.gira{animation:gira 14s linear infinite}@keyframes gira{to{transform:rotate(360deg)}}
+.gira-poco{animation:tw 2.4s ease-in-out infinite}@keyframes tw{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.tiembla{animation:tiembla .9s ease-in-out infinite}@keyframes tiembla{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.cae{animation:cae 3s ease-in infinite}@keyframes cae{0%{transform:translate(-10px,-6px) rotate(-20deg);opacity:1}70%{opacity:1}100%{transform:translate(28px,26px) rotate(40deg);opacity:0}}
+.cuelga{animation:cuelga 2.8s ease-in-out infinite}@keyframes cuelga{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.ondas path{animation:onda 1.6s ease-in-out infinite;opacity:.2}@keyframes onda{0%,100%{opacity:.2}50%{opacity:1}}
+.bota{animation:bota 1.2s ease-in-out infinite}@keyframes bota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.pelota{animation:pelota 2s ease-in-out infinite alternate}@keyframes pelota{from{transform:translate(0,0)}to{transform:translate(88px,18px)}}
+.pupila{animation:mira 3s ease-in-out infinite}@keyframes mira{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
+.rayo{animation:rayo 1.6s steps(1) infinite}@keyframes rayo{0%,60%{opacity:1}70%,80%{opacity:.15}90%,100%{opacity:1}}
+.brilla{animation:pop 2s ease-in-out infinite;transform-origin:100px 84px}
+.manecilla{animation:gira 8s linear infinite}
+.confeti{animation:bota 1.8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.ill *{animation:none!important}}
+
+.lede2{max-width:62ch}
+.sec-h{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:baseline;margin-bottom:.4rem}.sec-h .num{font-family:var(--display);font-size:1.1rem;background:var(--yellow);color:var(--navy);border-radius:999px;padding:.1rem .8rem;letter-spacing:.08em}
+.concepts{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1rem}
+.cpt{background:var(--card);border:3px solid var(--navy);border-radius:20px;padding:1rem 1rem 1.2rem;display:grid;gap:.6rem;align-content:start}
+.cpt.b{border-color:var(--yellow)}.cpt .w{font-family:var(--display);font-size:3rem;text-transform:uppercase;line-height:1;display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.cpt .pr{font-family:var(--body);font-size:1rem;font-weight:400;color:var(--muted);letter-spacing:0;text-transform:none}
+.cpt .es{display:inline-block;background:var(--navy);color:var(--yellow);border-radius:10px;padding:.2rem .7rem;font-weight:700;justify-self:start}.cpt.b .es{background:var(--yellow);color:var(--navy)}
+.cpt .cue{margin:0;font-weight:700}.cpt .truco{margin:0;color:var(--muted);font-size:.98rem;border-top:1px solid var(--line);padding-top:.6rem}
+.gal-h{font-family:var(--display);font-size:1.9rem;text-transform:uppercase;margin:1.6rem 0 .6rem;display:flex;gap:.6rem;align-items:center}
+.gal-h i{display:inline-block;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--navy);border:2px solid var(--navy)}.gal-h.b i{background:var(--yellow)}.gal-h.c i{background:#fff}
+.gal{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.gal li{display:grid;grid-template-columns:116px 1fr;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.7rem}
+.gal .ill{padding:.3rem;border-radius:14px}.gal .listen{margin-top:.45rem;font-size:.82rem;padding:.25rem .8rem}.gal .sen{font-size:1.25rem;font-weight:700;line-height:1.3}.gal .situ{display:block;color:var(--muted);font-size:.93rem;margin-top:.25rem}
+.k{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);padding:0 .1em}.gal .b .k,.k.b{background:none;border-bottom:3px solid var(--fg)}
+.tipcard{background:var(--yellow);color:var(--navy);border-radius:18px;padding:1.2rem 1.3rem;margin-top:1.6rem;max-width:760px;transform:rotate(-.6deg)}
+.tipcard .hand{display:block;margin-bottom:.3rem}.tipcard p{margin:.15rem 0;font-weight:700;font-size:1.1rem}
+
+.tracker{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 1.4rem;padding:0;list-style:none}
+.tracker li{border:2px solid var(--fg);border-radius:999px;padding:.25rem .8rem;font-size:.85rem;font-weight:700;opacity:.6}.tracker li.ok{background:var(--navy);color:var(--yellow);border-color:var(--navy);opacity:1}
+.ejb{margin-top:2.2rem;padding-top:1.4rem;border-top:2px dashed var(--line)}.ejb h3{font-size:2rem;margin-bottom:.2rem}.ejb .ins{margin:.2rem 0 1rem;max-width:62ch}
+.items{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;max-width:780px}.items>li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;display:grid;gap:.6rem}
+.items .fr{margin:0;font-size:1.15rem;font-weight:600}.items .gap{display:inline-block;min-width:4.2em;border-bottom:3px solid var(--fg);text-align:center;font-family:var(--italic);font-style:italic}
+.ops{display:flex;gap:.6rem;flex-wrap:wrap}.ops .opt{min-height:2.8rem;min-width:6.5rem;text-align:center;text-transform:uppercase;font-weight:700;letter-spacing:.03em}
+.opt.mal{border-style:dashed;opacity:.55}.opt.bien{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+.fb{margin:0;font-weight:700;min-height:1.2em}.fb.si{color:var(--green)}.fb.no{color:var(--red)}.fb small{display:block;font-weight:400;color:var(--muted);margin-top:.15rem;font-size:.95rem}
+.dsent{font-size:1.3rem}.dq{margin:0;color:var(--muted);font-weight:700}.toks{display:flex;flex-wrap:wrap;gap:.4rem}.toks[hidden]{display:none}.tok{font:inherit;font-size:1.1rem;font-weight:600;background:var(--card);border:2px dashed var(--line);border-radius:10px;padding:.3rem .65rem;color:var(--fg);cursor:pointer;min-height:2.6rem}.tok:hover{border-color:var(--fg)}
+.tok.mal{border-color:var(--red);text-decoration:line-through;text-decoration-color:var(--red)}.tok.sel{background:var(--yellow);color:var(--navy)}
+.btn{font:inherit;font-weight:700;border:2px solid var(--fg);background:var(--card);color:var(--fg);border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;min-height:2.8rem;justify-self:start}.btn.pri{background:var(--yellow);color:var(--navy);border-color:var(--navy)}.btn[disabled]{opacity:.45;cursor:default}
+.btn:focus-visible,.tok:focus-visible,.chip:focus-visible,.bk:focus-visible,.inp:focus-visible,.qo:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.wr{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.inp{font:inherit;font-size:1.1rem;border:2px solid var(--fg);border-radius:10px;padding:.5rem .8rem;min-width:9rem;background:var(--card);color:var(--fg)}
+.pool{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1rem;max-width:780px}.chip{font:inherit;font-weight:700;border:2px solid var(--fg);background:var(--card);color:var(--fg);border-radius:999px;padding:.5rem 1rem;cursor:pointer;min-height:2.8rem}
+.chip.sel{background:var(--yellow);color:var(--navy);transform:scale(1.05)}.chip.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bks{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-width:780px}.bk{font:inherit;text-align:left;background:var(--card);border:3px solid var(--navy);border-radius:16px;padding:.8rem;cursor:pointer;color:var(--fg);min-height:7rem;display:grid;gap:.5rem;align-content:start}
+.bk:nth-child(2){border-color:var(--yellow)}.bk b{font-family:var(--display);font-size:1.8rem;text-transform:uppercase;line-height:1}.bk .got{display:flex;flex-wrap:wrap;gap:.35rem}.bk .got span{background:var(--navy);color:var(--cream);border-radius:999px;padding:.15rem .6rem;font-size:.9rem;font-weight:700}
+.bk:nth-child(2) .got span{background:var(--yellow);color:var(--navy)}.bk:nth-child(3) .got span{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;margin:0 0 .8rem;max-width:780px}.q legend{font-weight:700;padding:0 .3rem}.q .sit{margin:.2rem 0 .6rem;font-weight:600}
+.qo{display:block;width:100%;text-align:left;font:inherit;font-size:1.1rem;font-family:var(--italic);font-style:italic;border:2px solid var(--fg);background:var(--card);color:var(--fg);border-radius:12px;padding:.7rem .9rem;margin:.4rem 0;cursor:pointer;min-height:3rem}
+.qo.sel{outline:3px solid var(--yellow);outline-offset:1px;background:#FFF3C4;color:var(--navy)}.qo.bien{background:var(--navy);color:var(--cream);border-color:var(--navy)}.qo.mal{border-color:var(--red);text-decoration:line-through;text-decoration-color:var(--red);opacity:.8}
+.result{background:var(--navy);color:var(--cream);border-radius:20px;padding:1.3rem 1.4rem;max-width:780px;margin-top:1rem;display:grid;gap:.5rem}.result h4{margin:0;font-family:var(--display);font-size:2.4rem;text-transform:uppercase;line-height:1}.result p{margin:0}.result ul{margin:.2rem 0 0;padding-left:1.1rem}
+.result .big{font-family:var(--display);font-size:3.4rem;line-height:1;color:var(--yellow)}
+@media (max-width:760px){.gal li{grid-template-columns:96px 1fr}}
+</style></head><body>
+<header class="wrap top"><a class="brand" href="../../"><span class="badge" aria-hidden="true">MM</span><span>MMercedesEnglish</span></a><a class="brand" href="../">Todos los tips</a><span class="pill">Beginner Tips</span></header>
+<main>
+<section class="wrap hero"><div><h1><span class="mark">Say</span> o <span class="mark">Tell</span></h1><p class="lede">Las dos se traducen como «decir», y por eso se mezclan. La pista está en lo que viene después de la palabra.</p></div><div><div class="phone"><video src="reel.mp4" poster="reel.jpg" controls playsinline preload="none" aria-label="Tarjeta animada de la lección"></video></div></div></section>
+
+<section class="wrap more"><div class="sec-h"><span class="num">1</span><h2>La clave</h2></div><p class="lede2">Mira qué sigue al verbo. Si lo que sigue son las palabras que se dijeron, usa say. Si lo que sigue es la persona que las recibe, usa tell.</p>
+<div class="concepts"><article class="cpt "><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g transform="translate(56 96) scale(1.3)"><circle cx="0" cy="-22" r="16" fill="#0D1B3E"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#0D1B3E"/></g><g class="pop"><g transform="translate(96 24) scale(1.0)"><path d="M0 0 H70 Q84 0 84 14 V38 Q84 52 70 52 H22 L6 68 L10 52 H0 Q-14 52 -14 38 V14 Q-14 0 0 0 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/><text x="35.0" y="36.08" text-anchor="middle" font-family="Work Sans,sans-serif" font-weight="700" font-size="28" fill="#0D1B3E">Hello</text></g></g></svg></div><div class="w">SAY</div><span class="es">decir (las palabras)</span><p class="cue">Después de say va lo que se dice.</p><p class="truco">Si quieres nombrar a la persona con say, necesitas to: She said goodbye to me.</p></article><article class="cpt b"><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g transform="translate(34 100) scale(1.1)"><circle cx="0" cy="-22" r="16" fill="#0D1B3E"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#0D1B3E"/></g><g transform="translate(166 100) scale(1.1)"><circle cx="0" cy="-22" r="16" fill="#C9CEDB"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#C9CEDB"/></g><g class="flecha"><path d="M66 62 H110 M98 48 L116 62 L98 76" fill="none" stroke="#0D1B3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(58 14) scale(0.7)"><path d="M0 0 H44 Q58 0 58 14 V12 Q58 26 44 26 H22 L6 42 L10 26 H0 Q-14 26 -14 12 V14 Q-14 0 0 0 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/></g></svg></div><div class="w">TELL</div><span class="es">decir (a alguien), contar</span><p class="cue">Después de tell va la persona.</p><p class="truco">Tell va seguido de la persona: un pronombre (me, you, him, her, us, them) o un nombre (tell my sister). Se dice tell me, no «tell to me». Solo se salta en combinaciones fijas: tell the truth, a lie, a story, a joke, the time.</p></article></div>
+<div class="tipcard"><span class="hand">Tip Mercedes:</span><p>Con <span class="k ">SAY</span> van las palabras: say hello, say yes.</p><p>Con <span class="k ">TELL</span> va una persona: tell me, tell her, tell us.</p></div></section>
+
+<section class="wrap more"><div class="sec-h"><span class="num">2</span><h2>Mira cómo se usa</h2></div><p class="lede2">Fíjate en lo que viene justo después de cada verbo.</p><h3 class="gal-h a"><i></i>SAY</h3><ul class="gal"><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g transform="translate(56 96) scale(1.3)"><circle cx="0" cy="-22" r="16" fill="#0D1B3E"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#0D1B3E"/></g><g class="pop"><g transform="translate(96 24) scale(1.0)"><path d="M0 0 H70 Q84 0 84 14 V38 Q84 52 70 52 H22 L6 68 L10 52 H0 Q-14 52 -14 38 V14 Q-14 0 0 0 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/><text x="35.0" y="36.08" text-anchor="middle" font-family="Work Sans,sans-serif" font-weight="700" font-size="28" fill="#0D1B3E">Hello</text></g></g></svg></div><div><span class="sen">He <span class="k ">says</span> good morning to everyone.</span><span class="situ">Un saludo: lo importante son las palabras.</span><button class="listen" type="button" data-a="e1" aria-label="Listen to example 1">▶ <span>Listen</span></button><audio id="e1" src="ejemplo-1.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><rect x="64" y="14" width="72" height="132" rx="14" fill="#0D1B3E"/><rect x="72" y="30" width="56" height="94" rx="4" fill="#FFFBF0"/><rect x="80" y="40" width="40" height="8" rx="4" fill="#FFD23F"/><rect x="80" y="56" width="40" height="8" rx="4" fill="#C9CEDB"/><rect x="80" y="72" width="28" height="8" rx="4" fill="#C9CEDB"/><circle cx="100" cy="136" r="4" fill="#FFFBF0"/></svg></div><div><span class="sen">Ana <span class="k ">said</span> that she was busy.</span><span class="situ">Cuentas lo que dijo Ana.</span><button class="listen" type="button" data-a="e2" aria-label="Listen to example 2">▶ <span>Listen</span></button><audio id="e2" src="ejemplo-2.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><circle cx="100" cy="80" r="58" fill="#fff" stroke="#0D1B3E" stroke-width="7"/><circle cx="100" cy="80" r="5" fill="#0D1B3E"/><path d="M100 80 V40" stroke="#0D1B3E" stroke-width="7" stroke-linecap="round"/><path class="manecilla" style="transform-origin:100px 80px" d="M100 80 L128 96" stroke="#FFD23F" stroke-width="7" stroke-linecap="round"/><g stroke="#0D1B3E" stroke-width="4" stroke-linecap="round"><path d="M100 28 V34 M100 126 V132 M48 80 H54 M146 80 H152"/></g></svg></div><div><span class="sen">Please, <span class="k ">say</span> it again, slowly.</span><span class="situ">Pides repetir las mismas palabras.</span><button class="listen" type="button" data-a="e3" aria-label="Listen to example 3">▶ <span>Listen</span></button><audio id="e3" src="ejemplo-3.m4a" preload="none"></audio></div></li></ul><h3 class="gal-h b"><i></i>TELL</h3><ul class="gal"><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><circle cx="100" cy="80" r="58" fill="#fff" stroke="#0D1B3E" stroke-width="7"/><circle cx="100" cy="80" r="5" fill="#0D1B3E"/><path d="M100 80 V40" stroke="#0D1B3E" stroke-width="7" stroke-linecap="round"/><path class="manecilla" style="transform-origin:100px 80px" d="M100 80 L128 96" stroke="#FFD23F" stroke-width="7" stroke-linecap="round"/><g stroke="#0D1B3E" stroke-width="4" stroke-linecap="round"><path d="M100 28 V34 M100 126 V132 M48 80 H54 M146 80 H152"/></g></svg></div><div><span class="sen">Can you <span class="k b">tell</span> me the time?</span><span class="situ">Le pides la hora a alguien.</span><button class="listen" type="button" data-a="e4" aria-label="Listen to example 4">▶ <span>Listen</span></button><audio id="e4" src="ejemplo-4.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><path d="M100 36 Q70 20 28 28 V128 Q70 120 100 138 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5" stroke-linejoin="round"/><path d="M100 36 Q130 20 172 28 V128 Q130 120 100 138 Z" fill="#fff" stroke="#0D1B3E" stroke-width="5" stroke-linejoin="round"/><path d="M118 56 Q140 50 158 54 M118 76 Q140 70 158 74 M118 96 Q140 90 158 94" fill="none" stroke="#C9CEDB" stroke-width="5" stroke-linecap="round"/></svg></div><div><span class="sen">My grandma <span class="k b">told</span> us a story every night.</span><span class="situ">Cuentas algo a personas concretas.</span><button class="listen" type="button" data-a="e5" aria-label="Listen to example 5">▶ <span>Listen</span></button><audio id="e5" src="ejemplo-5.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g transform="translate(34 100) scale(1.1)"><circle cx="0" cy="-22" r="16" fill="#0D1B3E"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#0D1B3E"/></g><g transform="translate(166 100) scale(1.1)"><circle cx="0" cy="-22" r="16" fill="#C9CEDB"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#C9CEDB"/></g><g class="flecha"><path d="M66 62 H110 M98 48 L116 62 L98 76" fill="none" stroke="#0D1B3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(58 14) scale(0.7)"><path d="M0 0 H44 Q58 0 58 14 V12 Q58 26 44 26 H22 L6 42 L10 26 H0 Q-14 26 -14 12 V14 Q-14 0 0 0 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/></g></svg></div><div><span class="sen">He <span class="k b">told</span> his boss a lie.</span><span class="situ">Primero la persona, luego lo que le dijo.</span><button class="listen" type="button" data-a="e6" aria-label="Listen to example 6">▶ <span>Listen</span></button><audio id="e6" src="ejemplo-6.m4a" preload="none"></audio></div></li></ul></section>
+
+<section class="wrap more" id="practica"><div class="sec-h"><span class="num">3</span><h2>Your turn</h2></div>
+<p class="lede2">Five exercises to check that you got it. No translating: you choose, spot errors, write, sort and finish with a mini test. Every answer comes with a short explanation in Spanish.</p>
+<ul class="tracker" aria-label="Your progress"><li data-k="elegir">1 Choose</li><li data-k="detective">2 Detective</li><li data-k="escribe">3 Write</li><li data-k="clasifica">4 Sort</li><li data-k="examen">5 Mini test</li></ul>
+
+<div class="ejb"><h3>1 · Choose the word</h3><p class="ins">Read the sentence and choose say or tell in the right form.</p><div id="ej-elegir"></div></div>
+<div class="ejb"><h3>2 · Error detective</h3><p class="ins">Every sentence has one mistake. Find it: tap the wrong word, then choose how to fix it.</p><div id="ej-detective"></div></div>
+<div class="ejb"><h3>3 · Write the word</h3><p class="ins">No options this time: type the missing word. If you get stuck, ask for a hint.</p><div id="ej-escribe"></div></div>
+<div class="ejb"><h3>4 · Sort it out</h3><p class="ins">Each word goes with one of the two verbs. Tap a word, then tap the box where it belongs.</p><div id="ej-clasifica"></div></div>
+<div class="ejb"><h3>5 · Mini test</h3><p class="ins">Six real-life situations. Choose the correct sentence for each one, then check at the end. With 5 or more correct, you have got the difference.</p><div id="ej-examen"></div></div>
+<div class="result" id="final" hidden><h4>You finished all five!</h4><p>How you did on the first try:</p><ul></ul><p>If one exercise was hard, go back to exercise 1 and take another test.</p></div>
+</section>
+
+<section class="wrap"><div class="invite"><h2>¿Lo practicamos en vivo?</h2><p>En mis clases por Zoom practicas estas diferencias conmigo, con ejemplos de tu día a día.</p><a class="cta" href="../../#programa">Conoce mis clases</a></div></section>
+</main>
+<footer class="wrap"><div class="tl">Tiny Tips, Big Progress</div></footer>
+<script type="application/json" id="lec">{"elegir": [{"f": "She ___ me her name.", "ok": "told", "o": ["said", "told"], "why": "Después viene la persona (me): tell me."}, {"f": "Maria ___ goodbye and left.", "ok": "said", "o": ["said", "told"], "why": "Goodbye es una palabra, no una persona: say goodbye."}, {"f": "Please ___ us the truth.", "ok": "tell", "o": ["say", "tell"], "why": "Tell + persona (us) + lo que cuentas."}, {"f": "My brother ___ a funny story at dinner.", "ok": "told", "o": ["said", "told"], "why": "Contar una historia siempre es tell a story."}, {"f": "What did you ___?", "ok": "say", "o": ["say", "tell"], "why": "No hay persona: preguntas por las palabras."}, {"f": "Can you ___ me where the bank is?", "ok": "tell", "o": ["say", "tell"], "why": "Hay una persona (me) que recibe la información."}, {"f": "He ___ thank you to the waiter.", "ok": "said", "o": ["said", "told"], "why": "Thank you son las palabras; el mesero entra con to."}, {"f": "I ___ my mom about my day.", "ok": "told", "o": ["said", "told"], "why": "Tell + persona (my mom)."}], "detective": [{"f": "She said me the answer.", "err": "said", "fix": "told", "o": ["told", "asked", "spoke"], "why": "Con la persona directa (me), el verbo es tell: she told me."}, {"f": "He told hello to his neighbor.", "err": "told", "fix": "said", "o": ["said", "called", "gave"], "why": "Hello es una palabra, no una persona: he said hello."}, {"f": "He said us a funny story.", "err": "said", "fix": "told", "o": ["told", "asked", "spoke"], "why": "Una historia se cuenta a una persona (us): tell us a story."}, {"f": "Please say me your address.", "err": "say", "fix": "tell", "o": ["tell", "speak", "talk"], "why": "Con la persona (me) justo después, usa tell: tell me."}, {"f": "She told that she was tired.", "err": "told", "fix": "said", "o": ["said", "asked", "called"], "why": "Después de tell va la persona (told me, told him). Sin persona, se usa said."}], "escribe": [{"f": "Can you ___ me the way to the station?", "ok": ["tell"], "hint": "Después viene la persona: me.", "why": "Tell me the way."}, {"f": "He ___ 'I love you' to his wife.", "ok": ["said", "says"], "hint": "Son palabras, y la persona entra con to.", "why": "Say + palabras + to + persona."}, {"f": "Don't ___ anyone my secret!", "ok": ["tell"], "hint": "Un secreto se cuenta a alguien.", "why": "Tell anyone a secret."}, {"f": "She ___ good night and turned off the light.", "ok": ["said"], "hint": "Good night es una expresión, no una persona. Pasado.", "why": "Said good night."}, {"f": "The teacher ___ the students to open their books.", "ok": ["told"], "hint": "Después viene la persona: the students. Pasado.", "why": "Told + persona + to + verbo."}], "clasifica": {"cajas": ["SAY", "TELL"], "pista": "Piensa: ¿es una palabra o expresión que dices (say) o algo que cuentas o informas (tell)?", "items": [{"t": "hello", "b": 0}, {"t": "sorry", "b": 0}, {"t": "good night", "b": 0}, {"t": "thank you", "b": 0}, {"t": "yes", "b": 0}, {"t": "the truth", "b": 1}, {"t": "a lie", "b": 1}, {"t": "a story", "b": 1}, {"t": "a joke", "b": 1}, {"t": "the time", "b": 1}]}, "examen": [{"sit": "You tell your sister a secret.", "o": ["I told my sister a secret.", "I said my sister a secret."], "why": "Hay una persona que recibe lo que dices: tell.", "rep": "Repasa: tell va con la persona (tell me, tell my sister)."}, {"sit": "You report what the doctor said.", "o": ["The doctor said I should rest.", "The doctor told that I should rest."], "why": "Sin persona después del verbo, se usa say. Con tell necesitarías: told me.", "rep": "Repasa: sin persona, usa say."}, {"sit": "You say goodbye to your coworkers.", "o": ["I said goodbye to everyone.", "I told goodbye to everyone."], "why": "Goodbye es una palabra: say goodbye.", "rep": "Repasa: say va con palabras y expresiones (hello, goodbye, thank you)."}, {"sit": "You ask a stranger for the time.", "o": ["Can you tell me the time?", "Can you say me the time?"], "why": "Tell the time es una combinación fija, y me es la persona.", "rep": "Repasa: tell the time, tell the truth y tell a story son combinaciones fijas."}, {"sit": "You tell your friends a joke.", "o": ["He told his friends a joke.", "He said his friends a joke."], "why": "Un chiste se cuenta: tell a joke.", "rep": "Repasa: se cuentan (tell) las historias, los chistes, las mentiras y la verdad."}, {"sit": "You use say and mention the person.", "o": ["She said to me that she was late.", "She said me that she was late."], "why": "Con say, la persona entra con to.", "rep": "Repasa: say + to + persona."}], "palabras": ["say", "tell"]}</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('lec').textContent);
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).toLowerCase().replace(/[.,!?¿¡"“”']/g,' ').replace(/\s+/g,' ').trim()}
+var pills={};[].slice.call(document.querySelectorAll('.tracker li')).forEach(function(l){pills[l.dataset.k]=l});
+var score={};
+function done(k,txt){if(pills[k])pills[k].classList.add('ok');score[k]=txt;
+ var all=Object.keys(pills).every(function(x){return pills[x].classList.contains('ok')});if(all)final()}
+function fb(p,ok,msg,why){p.className='fb '+(ok?'si':'no');p.textContent='';p.appendChild(document.createTextNode((ok?'✓ ':'✗ ')+msg));if(why){var s=el('small',null,why);p.appendChild(s)}}
+
+/* 1. Elige */
+(function(){var root=document.getElementById('ej-elegir'),ul=el('ul','items'),n=D.elegir.length,got=0,first=0;var st=el('p','fb');st.setAttribute('aria-live','polite');
+ D.elegir.forEach(function(it){var li=el('li'),p=el('p','fr'),parts=it.f.split('___');p.appendChild(document.createTextNode(parts[0]));var g=el('span','gap','\u00a0');p.appendChild(g);p.appendChild(document.createTextNode(parts[1]||''));
+  var ops=el('div','ops'),f=el('p','fb');f.setAttribute('aria-live','polite');var miss=false,fin=false;
+  (it.o||D.palabras).forEach(function(w){var b=el('button','opt',w);b.type='button';b.addEventListener('click',function(){if(fin||b.classList.contains('mal'))return;
+   if(w===it.ok){fin=true;b.classList.add('bien');g.textContent=w;fb(f,true,'Correct.',it.why);got++;if(!miss)first++;[].slice.call(ops.children).forEach(function(x){x.disabled=true});
+    st.textContent=got===n?'Done! First try: '+first+' of '+n+'.':got+' of '+n+'.';if(got===n)done('elegir',first+' of '+n+' on the first try')}
+   else{miss=true;b.classList.add('mal');fb(f,false,'Not yet. Think about the rule and try again.')}});ops.appendChild(b)});
+  li.appendChild(p);li.appendChild(ops);li.appendChild(f);ul.appendChild(li)});
+ root.appendChild(ul);root.appendChild(st)})();
+
+/* 2. Detective */
+(function(){var root=document.getElementById('ej-detective'),ul=el('ul','items'),n=D.detective.length,got=0,first=0;var st=el('p','fb');st.setAttribute('aria-live','polite');
+ D.detective.forEach(function(it){var li=el('li'),q=el('p','dq','Tap the wrong word.'),toks=el('div','toks dtoks'),extra=el('div','ops'),f=el('p','fb'),fin=false,miss=false;f.setAttribute('aria-live','polite');
+  function ok(msg){fin=true;got++;if(!miss)first++;fb(f,true,msg,it.why);extra.innerHTML='';q.textContent='';[].slice.call(toks.children).forEach(function(x){x.disabled=true});
+   st.textContent=got===n?'Done! First try: '+first+' of '+n+'.':got+' of '+n+'.';if(got===n)done('detective',first+' of '+n+' on the first try')}
+  it.f.split(' ').forEach(function(w){var clean=w.replace(/[.,!?]/g,'');var b=el('button','tok',w);b.type='button';
+   b.addEventListener('click',function(){if(fin||b.classList.contains('mal')||b.classList.contains('sel'))return;
+    if(clean.toLowerCase()===it.err.toLowerCase()){b.classList.add('sel');extra.innerHTML='';q.textContent='How do you fix it?';fb(f,true,'There it is.');
+     it.o.forEach(function(o){var c=el('button','opt',o);c.type='button';c.addEventListener('click',function(){if(fin||c.classList.contains('mal'))return;if(o===it.fix){c.classList.add('bien');ok('Well done: '+it.fix+'.')}else{miss=true;c.classList.add('mal');fb(f,false,'That is not the fix. Try another.')}});extra.appendChild(c)})}
+    else{miss=true;b.classList.add('mal');fb(f,false,'That word is fine. Look for another one.')}});toks.appendChild(b)});
+  li.appendChild(q);li.appendChild(toks);li.appendChild(extra);li.appendChild(f);ul.appendChild(li)});
+ root.appendChild(ul);root.appendChild(st)})();
+
+/* 3. Escribe */
+(function(){var root=document.getElementById('ej-escribe'),ul=el('ul','items'),n=D.escribe.length,got=0,first=0;var st=el('p','fb');st.setAttribute('aria-live','polite');
+ D.escribe.forEach(function(it){var li=el('li'),p=el('p','fr'),parts=it.f.split('___');p.appendChild(document.createTextNode(parts[0]));var g=el('span','gap','\u00a0');p.appendChild(g);p.appendChild(document.createTextNode(parts[1]||''));
+  var wr=el('div','wr'),inp=el('input','inp');inp.type='text';inp.autocomplete='off';inp.autocapitalize='off';inp.spellcheck=false;inp.setAttribute('aria-label','Type the missing word');
+  var b=el('button','btn pri','Check');b.type='button';var h=el('button','btn','Give me a hint');h.type='button';var f=el('p','fb');f.setAttribute('aria-live','polite');var fin=false,miss=false;
+  function check(){if(fin)return;var v=norm(inp.value);if(!v){fb(f,false,'Type a word first.');return}
+   if(it.ok.some(function(a){return norm(a)===v})){fin=true;g.textContent=it.ok[0];fb(f,true,'Correct.',it.why);inp.disabled=b.disabled=h.disabled=true;got++;if(!miss)first++;
+    st.textContent=got===n?'Done! First try: '+first+' of '+n+'.':got+' of '+n+'.';if(got===n)done('escribe',first+' of '+n+' on the first try')}
+   else{miss=true;fb(f,false,'Not yet. Check the rule and try again.')}}
+  b.addEventListener('click',check);inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();check()}});
+  h.addEventListener('click',function(){miss=true;fb(f,false,'Hint: '+it.hint)});
+  wr.appendChild(inp);wr.appendChild(b);wr.appendChild(h);li.appendChild(p);li.appendChild(wr);li.appendChild(f);ul.appendChild(li)});
+ root.appendChild(ul);root.appendChild(st)})();
+
+/* 4. Clasifica */
+(function(){var root=document.getElementById('ej-clasifica'),C=D.clasifica,pool=el('div','pool'),bks=el('div','bks'),st=el('p','fb');st.setAttribute('aria-live','polite');
+ var sel=null,got=0,n=C.items.length,miss={};
+ shuf(C.items).forEach(function(it){var c=el('button','chip',it.t);c.type='button';c.addEventListener('click',function(){if(c.disabled)return;if(sel)sel.classList.remove('sel');sel=c;c.classList.add('sel');c._it=it;st.className='fb';st.textContent='Now tap the box where it goes.'});pool.appendChild(c)});
+ C.cajas.forEach(function(name,i){var b=el('button','bk');b.type='button';b.appendChild(el('b',null,name));var got_=el('div','got');b.appendChild(got_);
+  b.addEventListener('click',function(){if(!sel)return;var it=sel._it,chip=sel;
+   if(it.b===i){var s=el('span',null,it.t);got_.appendChild(s);chip.disabled=true;chip.style.display='none';chip.classList.remove('sel');sel=null;got++;fb(st,true,'Good: '+it.t+' goes with '+name+'.');
+    if(got===n){var fm=Object.keys(miss).length;st.className='fb si';st.textContent='✓ Done! First try: '+(n-fm)+' of '+n+'.';done('clasifica',(n-fm)+' of '+n+' on the first try')}}
+   else{miss[it.t]=1;chip.classList.remove('shake');void chip.offsetWidth;chip.classList.add('shake');fb(st,false,'Not that one. '+C.pista)}});bks.appendChild(b)});
+ root.appendChild(pool);root.appendChild(bks);root.appendChild(st)})();
+
+/* 5. Mini examen */
+(function(){var root=document.getElementById('ej-examen'),Q=D.examen,form=el('div'),chosen={},qs=[];
+ function build(){form.innerHTML='';chosen={};qs=[];res.innerHTML='';btn.disabled=true;
+  Q.forEach(function(q,qi){var fs=el('fieldset','q'),lg=el('legend',null,'Question '+(qi+1));fs.appendChild(lg);fs.appendChild(el('p','sit',q.sit));
+   var fbp=el('p','fb');fbp.setAttribute('aria-live','polite');var btns=[];
+   shuf(q.o.map(function(t,i){return{t:t,ok:i===0}})).forEach(function(o){var b=el('button','qo',o.t);b.type='button';b._ok=o.ok;btns.push(b);
+    b.addEventListener('click',function(){if(fs.dataset.locked)return;btns.forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');chosen[qi]=b;btn.disabled=Object.keys(chosen).length<Q.length});fs.appendChild(b)});
+   fs.appendChild(fbp);fs._btns=btns;fs._fb=fbp;qs.push(fs);form.appendChild(fs)})}
+ var btn=el('button','btn pri','Check my test');btn.type='button';btn.disabled=true;var res=el('div');res.setAttribute('aria-live','polite');
+ btn.addEventListener('click',function(){var right=0,wrong=[];
+  qs.forEach(function(fs,qi){fs.dataset.locked='1';var c=chosen[qi],ok=c._ok;if(ok)right++;else wrong.push(Q[qi]);
+   fs._btns.forEach(function(b){b.classList.remove('sel');if(b._ok)b.classList.add('bien');else if(b===c)b.classList.add('mal')});
+   fb(fs._fb,ok,ok?'Correct.':'The correct one is highlighted.',Q[qi].why)});
+  btn.disabled=true;res.innerHTML='';var box=el('div','result');var need=Math.ceil(Q.length*0.8);
+  box.appendChild(el('div','big',right+' / '+Q.length));
+  box.appendChild(el('h4',null,right>=need?'You have got the difference!':'Almost: review and try again'));
+  if(wrong.length){box.appendChild(el('p',null,'To review:'));var u=el('ul');var seen={};wrong.forEach(function(q){if(!seen[q.rep]){seen[q.rep]=1;u.appendChild(el('li',null,q.rep))}});box.appendChild(u)}
+  else box.appendChild(el('p',null,'All correct on the first try.'));
+  var again=el('button','btn','Take another test');again.type='button';again.addEventListener('click',function(){build()});box.appendChild(again);res.appendChild(box);
+  done('examen',right+' of '+Q.length);box.scrollIntoView({behavior:'smooth',block:'nearest'})});
+ root.appendChild(form);root.appendChild(btn);root.appendChild(res);build();
+})();
+
+[].slice.call(document.querySelectorAll('.listen')).forEach(function(b){var a=document.getElementById(b.dataset.a),sp=b.querySelector('span');
+ b.addEventListener('click',function(){[].slice.call(document.querySelectorAll('audio')).forEach(function(x){if(x!==a){x.pause();x.currentTime=0}});if(a.paused){a.play()}else{a.pause()}});
+ a.addEventListener('play',function(){sp.textContent='Pause'});a.addEventListener('pause',function(){sp.textContent='Listen'});a.addEventListener('ended',function(){sp.textContent='Listen'})});
+function final(){var f=document.getElementById('final');if(!f||f.dataset.on)return;f.dataset.on='1';f.hidden=false;
+ var u=f.querySelector('ul');['elegir','detective','escribe','clasifica','examen'].forEach(function(k){if(score[k]){var l=el('li',null,pills[k].textContent.replace(/^✓ /,'')+': '+score[k]);u.appendChild(l)}})}
+})();
+</script>
+</body></html>

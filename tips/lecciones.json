@@ -33,5 +33,33 @@
   "serie": "No digas...Di...",
   "descripcion": "Con he, she e it, el verbo en presente lleva una S. Algunos verbos cambian un poco más.",
   "fecha": "2026-12-03"
+ },
+ {
+  "slug": "say-vs-tell",
+  "titulo": "Say o Tell",
+  "serie": "Beginner Tips",
+  "descripcion": "Las dos se traducen como «decir». Con say hablas de las palabras; con tell, de la persona que las recibe.",
+  "fecha": "2026-12-09"
+ },
+ {
+  "slug": "fun-vs-funny",
+  "titulo": "Fun o Funny",
+  "serie": "Beginner Tips",
+  "descripcion": "Fun es lo que disfrutas. Funny es lo que te hace reír. Una montaña rusa es fun; un chiste es funny.",
+  "fecha": "2026-12-09"
+ },
+ {
+  "slug": "hear-vs-listen",
+  "titulo": "Hear o Listen",
+  "serie": "Beginner Tips",
+  "descripcion": "Hear es oír: el sonido te llega solo. Listen es escuchar: pones atención, y va con to.",
+  "fecha": "2026-12-09"
+ },
+ {
+  "slug": "look-see-watch",
+  "titulo": "Look, See o Watch",
+  "serie": "Beginner Tips",
+  "descripcion": "Look dirige la vista (look at), see es lo que llega a tus ojos y watch es seguir algo que se mueve.",
+  "fecha": "2026-12-09"
  }
 ]
