@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fun o Funny · MMercedesEnglish</title><meta name="description" content="Fun es lo que disfrutas. Funny es lo que te hace reír. Una montaña rusa es fun; un chiste es funny.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Fun o Funny · MMercedesEnglish"><meta property="og:description" content="Fun es lo que disfrutas. Funny es lo que te hace reír. Una montaña rusa es fun; un chiste es funny."><meta property="og:image" content="reel.jpg">
+<style>
+@font-face{font-family:"Big Shoulders";src:url("../../assets/fonts/BigShoulders-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("../../assets/fonts/WorkSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("../../assets/fonts/WorkSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Lora";src:url("../../assets/fonts/Lora-Italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Nothing You Could Do";src:url("../_fuentes/NothingYouCouldDo-Regular.ttf") format("truetype");font-display:swap}
+:root{--navy:#0D1B3E;--yellow:#FFD23F;--cream:#FFFBF0;--bg:#FFFBF0;--fg:#0D1B3E;--muted:#4A5573;--card:#FFFFFF;--line:#D9D4C3;--red:#CD2823;--green:#1E9650;
+--display:"Big Shoulders","Arial Narrow",Impact,sans-serif;--body:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--italic:"Lora",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0D1B3E;--fg:#FFFBF0;--muted:#B8BFD3;--card:#15264F;--line:#2A3B66;color-scheme:dark}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.95;text-transform:uppercase;text-wrap:balance;margin:0}
+.mark{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);padding:0 .08em}
+.en{font-family:var(--italic);font-style:italic}
+a{color:inherit}
+.brand{display:flex;align-items:center;gap:.6rem;padding-block:1rem;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.badge{width:2.4rem;height:2.4rem;border-radius:50%;background:var(--yellow);color:var(--navy);display:grid;place-items:center;font-family:var(--display);font-size:1.15rem;letter-spacing:0;border:2px solid var(--navy);flex:none}
+.top{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.top .pill{margin-left:auto;border:1.5px solid var(--fg);border-radius:999px;padding:.2rem .7rem;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center;padding-block:1.5rem 3rem}.hero>div{min-width:0}
+.hero h1{font-size:clamp(3rem,9vw,6.2rem)}.lede{font-size:1.2rem;max-width:34ch;margin:1.2rem 0 0}
+.phone{justify-self:center;width:min(260px,100%);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:6px solid var(--navy);background:var(--navy)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding-block:2rem 3rem;border-top:2px solid var(--fg)}
+.steps{min-width:0}.step{min-height:72vh;display:flex;flex-direction:column;justify-content:center;gap:.8rem;padding-block:2rem;opacity:.45;transition:opacity .35s}
+.step.on{opacity:1}.kicker{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.step h2{font-size:clamp(2.3rem,6vw,3.6rem)}.step p{margin:0;max-width:38ch}
+.listen{align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;font:inherit;font-weight:700;font-size:.9rem;background:none;color:var(--fg);border:2px solid var(--fg);border-radius:999px;padding:.35rem .9rem;cursor:pointer}
+.listen:focus-visible,.opt:focus-visible,.cta:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.stage-col{min-width:0}.stage{position:sticky;top:calc(env(safe-area-inset-top,0px) + 1.2rem);min-height:24rem;display:grid;place-items:center}
+.card{width:100%;border-radius:18px;padding:1.4rem 1.2rem;background:#fff;color:var(--navy);border:3px solid var(--navy);text-align:center;animation:rise .55s cubic-bezier(.3,.7,.2,1)}
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.card .lab{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#56607A}
+.card .big{font-family:var(--display);font-size:3.2rem;line-height:1;text-transform:uppercase;margin:.3rem 0}
+.card .sent{font-family:var(--italic);font-style:italic;font-size:1.45rem;margin:.6rem 0}
+.card .tr{color:#56607A;font-size:.95rem}
+.card.navy{background:var(--navy);color:var(--cream);border-color:var(--navy)}.card.navy .lab{color:var(--yellow)}
+.card.no{border-color:var(--red)}.card.no .tag{color:var(--red)}.card.si{border-color:var(--green)}.card.si .tag{color:var(--green)}
+.tag{font-family:var(--display);font-size:2rem;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.strike{position:relative}.strike::after{content:"";position:absolute;left:-4px;right:-4px;top:55%;height:3px;background:var(--red);transform-origin:left;transform:scaleX(0);animation:draw .5s .5s forwards}
+.hl{background:linear-gradient(var(--yellow),var(--yellow)) no-repeat 0 85%/0% 45%;animation:hl .5s .5s forwards}
+@keyframes draw{to{transform:scaleX(1)}}@keyframes hl{to{background-size:100% 45%}}
+.card.tip{background:var(--yellow);border-color:var(--yellow);transform:rotate(-1deg)}
+.hand{font-family:"Nothing You Could Do","Segoe Print","Bradley Hand",cursive;font-size:1.4rem}
+.pairs{display:grid;grid-template-columns:auto auto;gap:.3rem 1rem;justify-content:center;align-items:baseline;margin-top:.4rem}.pairs b{font-family:var(--display);font-size:1.8rem;text-transform:uppercase}
+.dir svg{width:100%;height:auto;display:block;margin-top:.5rem}.dir circle{fill:var(--cream);stroke:var(--navy);stroke-width:3}.dir text{font-family:var(--display);font-size:22px;fill:var(--navy);text-anchor:middle}
+.dir .obj{animation:none}.dir.tu .obj{animation:toTu 1s .4s cubic-bezier(.6,.05,.3,1) forwards}.dir.otra .obj{animation:toOt 1s .4s cubic-bezier(.6,.05,.3,1) forwards}
+@keyframes toTu{from{transform:translateX(70px)}to{transform:translateX(-70px)}}@keyframes toOt{from{transform:translateX(-70px)}to{transform:translateX(70px)}}
+.dir.tu .obj{transform:translateX(70px)}.dir.otra .obj{transform:translateX(-70px)}
+section.more{padding-block:2.5rem;border-top:2px solid var(--fg)}section.more h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem}
+.ex{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}.ex li{border-left:4px solid var(--yellow);padding:.2rem 0 .2rem .9rem}.ex .en{font-size:1.3rem;display:block}.ex small{color:var(--muted);font-size:.95rem;display:block}.ex .listen{margin-top:.45rem;font-size:.82rem;padding:.25rem .75rem}
+.pick{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;max-width:760px}.pick li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;display:grid;gap:.6rem}
+.pick .fr{font-size:1.15rem;font-weight:600}.pick .gap{display:inline-block;min-width:4.2em;border-bottom:3px solid var(--fg);text-align:center;font-family:var(--italic);font-style:italic}
+.pick .ops{display:flex;gap:.6rem;flex-wrap:wrap}.pick .opt{min-height:2.8rem;min-width:6.5rem;text-align:center;text-transform:uppercase;font-weight:700;letter-spacing:.03em}
+.pick .opt.mal{border-style:dashed;opacity:.55;cursor:default}.pick .res{font-weight:700;min-height:1.2em;margin:0}.pick .res.si{color:var(--green)}.pick .res.no{color:var(--red)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;max-width:760px}.col{display:grid;gap:.6rem;min-width:0}
+.opt{font:inherit;text-align:left;padding:.75rem .9rem;border-radius:12px;border:2px solid var(--fg);background:var(--card);color:var(--fg);cursor:pointer;min-height:3.2rem}
+.opt.en{font-family:var(--italic);font-style:italic}.opt.sel{outline:3px solid var(--yellow);outline-offset:1px}.opt.done{background:var(--navy);color:var(--cream);border-color:var(--navy);cursor:default}
+.status{margin-top:.8rem;font-weight:700;min-height:1.6rem}
+.invite{background:var(--navy);color:var(--cream);border-radius:20px;padding:1.6rem 1.4rem;display:grid;gap:.8rem;margin-block:2.5rem}
+.invite h2{font-size:clamp(2rem,5vw,3rem);line-height:1.05}.invite p{margin:0;max-width:44ch}
+.cta{justify-self:start;background:var(--yellow);color:var(--navy);font-weight:700;text-decoration:none;border-radius:999px;padding:.7rem 1.3rem}
+footer{border-top:2px solid var(--fg);padding-block:1.4rem}footer .tl{font-family:var(--display);font-size:1.5rem;text-transform:uppercase}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:1.6rem}.phone{width:min(220px,70%)}
+.story{grid-template-columns:1fr;gap:0}.stage-col{order:-1;position:sticky;top:0;z-index:2;background:var(--bg);padding-block:.5rem}
+.stage{position:static;min-height:0}.card{padding:.9rem .8rem}.card .big{font-size:2.3rem}.card .sent{font-size:1.15rem;margin:.3rem 0}.step{min-height:62vh}.match{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}}
+
+.ill{background:#fff;border:3px solid var(--navy);border-radius:18px;display:grid;place-items:center;padding:.6rem;color:var(--navy)}
+.ill svg{width:100%;height:auto;max-height:150px;display:block}
+.pop{animation:pop 2.4s ease-in-out infinite;transform-origin:96px 76px}@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.flecha{animation:flecha 1.6s ease-in-out infinite}@keyframes flecha{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+.gira{animation:gira 14s linear infinite}@keyframes gira{to{transform:rotate(360deg)}}
+.gira-poco{animation:tw 2.4s ease-in-out infinite}@keyframes tw{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.tiembla{animation:tiembla .9s ease-in-out infinite}@keyframes tiembla{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.cae{animation:cae 3s ease-in infinite}@keyframes cae{0%{transform:translate(-10px,-6px) rotate(-20deg);opacity:1}70%{opacity:1}100%{transform:translate(28px,26px) rotate(40deg);opacity:0}}
+.cuelga{animation:cuelga 2.8s ease-in-out infinite}@keyframes cuelga{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.ondas path{animation:onda 1.6s ease-in-out infinite;opacity:.2}@keyframes onda{0%,100%{opacity:.2}50%{opacity:1}}
+.bota{animation:bota 1.2s ease-in-out infinite}@keyframes bota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.pelota{animation:pelota 2s ease-in-out infinite alternate}@keyframes pelota{from{transform:translate(0,0)}to{transform:translate(88px,18px)}}
+.pupila{animation:mira 3s ease-in-out infinite}@keyframes mira{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
+.rayo{animation:rayo 1.6s steps(1) infinite}@keyframes rayo{0%,60%{opacity:1}70%,80%{opacity:.15}90%,100%{opacity:1}}
+.brilla{animation:pop 2s ease-in-out infinite;transform-origin:100px 84px}
+.manecilla{animation:gira 8s linear infinite}
+.confeti{animation:bota 1.8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.ill *{animation:none!important}}
+
+.lede2{max-width:62ch}
+.sec-h{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:baseline;margin-bottom:.4rem}.sec-h .num{font-family:var(--display);font-size:1.1rem;background:var(--yellow);color:var(--navy);border-radius:999px;padding:.1rem .8rem;letter-spacing:.08em}
+.concepts{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1rem}
+.cpt{background:var(--card);border:3px solid var(--navy);border-radius:20px;padding:1rem 1rem 1.2rem;display:grid;gap:.6rem;align-content:start}
+.cpt.b{border-color:var(--yellow)}.cpt .w{font-family:var(--display);font-size:3rem;text-transform:uppercase;line-height:1;display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.cpt .pr{font-family:var(--body);font-size:1rem;font-weight:400;color:var(--muted);letter-spacing:0;text-transform:none}
+.cpt .es{display:inline-block;background:var(--navy);color:var(--yellow);border-radius:10px;padding:.2rem .7rem;font-weight:700;justify-self:start}.cpt.b .es{background:var(--yellow);color:var(--navy)}
+.cpt .cue{margin:0;font-weight:700}.cpt .truco{margin:0;color:var(--muted);font-size:.98rem;border-top:1px solid var(--line);padding-top:.6rem}
+.gal-h{font-family:var(--display);font-size:1.9rem;text-transform:uppercase;margin:1.6rem 0 .6rem;display:flex;gap:.6rem;align-items:center}
+.gal-h i{display:inline-block;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--navy);border:2px solid var(--navy)}.gal-h.b i{background:var(--yellow)}.gal-h.c i{background:#fff}
+.gal{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.gal li{display:grid;grid-template-columns:116px 1fr;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.7rem}
+.gal .ill{padding:.3rem;border-radius:14px}.gal .listen{margin-top:.45rem;font-size:.82rem;padding:.25rem .8rem}.gal .sen{font-size:1.25rem;font-weight:700;line-height:1.3}.gal .situ{display:block;color:var(--muted);font-size:.93rem;margin-top:.25rem}
+.k{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);padding:0 .1em}.gal .b .k,.k.b{background:none;border-bottom:3px solid var(--fg)}
+.tipcard{background:var(--yellow);color:var(--navy);border-radius:18px;padding:1.2rem 1.3rem;margin-top:1.6rem;max-width:760px;transform:rotate(-.6deg)}
+.tipcard .hand{display:block;margin-bottom:.3rem}.tipcard p{margin:.15rem 0;font-weight:700;font-size:1.1rem}
+
+.tracker{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 1.4rem;padding:0;list-style:none}
+.tracker li{border:2px solid var(--fg);border-radius:999px;padding:.25rem .8rem;font-size:.85rem;font-weight:700;opacity:.6}.tracker li.ok{background:var(--navy);color:var(--yellow);border-color:var(--navy);opacity:1}
+.ejb{margin-top:2.2rem;padding-top:1.4rem;border-top:2px dashed var(--line)}.ejb h3{font-size:2rem;margin-bottom:.2rem}.ejb .ins{margin:.2rem 0 1rem;max-width:62ch}
+.items{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;max-width:780px}.items>li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;display:grid;gap:.6rem}
+.items .fr{margin:0;font-size:1.15rem;font-weight:600}.items .gap{display:inline-block;min-width:4.2em;border-bottom:3px solid var(--fg);text-align:center;font-family:var(--italic);font-style:italic}
+.ops{display:flex;gap:.6rem;flex-wrap:wrap}.ops .opt{min-height:2.8rem;min-width:6.5rem;text-align:center;text-transform:uppercase;font-weight:700;letter-spacing:.03em}
+.opt.mal{border-style:dashed;opacity:.55}.opt.bien{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+.fb{margin:0;font-weight:700;min-height:1.2em}.fb.si{color:var(--green)}.fb.no{color:var(--red)}.fb small{display:block;font-weight:400;color:var(--muted);margin-top:.15rem;font-size:.95rem}
+.dsent{font-size:1.3rem}.dq{margin:0;color:var(--muted);font-weight:700}.toks{display:flex;flex-wrap:wrap;gap:.4rem}.toks[hidden]{display:none}.tok{font:inherit;font-size:1.1rem;font-weight:600;background:var(--card);border:2px dashed var(--line);border-radius:10px;padding:.3rem .65rem;color:var(--fg);cursor:pointer;min-height:2.6rem}.tok:hover{border-color:var(--fg)}
+.tok.mal{border-color:var(--red);text-decoration:line-through;text-decoration-color:var(--red)}.tok.sel{background:var(--yellow);color:var(--navy)}
+.btn{font:inherit;font-weight:700;border:2px solid var(--fg);background:var(--card);color:var(--fg);border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;min-height:2.8rem;justify-self:start}.btn.pri{background:var(--yellow);color:var(--navy);border-color:var(--navy)}.btn[disabled]{opacity:.45;cursor:default}
+.btn:focus-visible,.tok:focus-visible,.chip:focus-visible,.bk:focus-visible,.inp:focus-visible,.qo:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.wr{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.inp{font:inherit;font-size:1.1rem;border:2px solid var(--fg);border-radius:10px;padding:.5rem .8rem;min-width:9rem;background:var(--card);color:var(--fg)}
+.pool{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1rem;max-width:780px}.chip{font:inherit;font-weight:700;border:2px solid var(--fg);background:var(--card);color:var(--fg);border-radius:999px;padding:.5rem 1rem;cursor:pointer;min-height:2.8rem}
+.chip.sel{background:var(--yellow);color:var(--navy);transform:scale(1.05)}.chip.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bks{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-width:780px}.bk{font:inherit;text-align:left;background:var(--card);border:3px solid var(--navy);border-radius:16px;padding:.8rem;cursor:pointer;color:var(--fg);min-height:7rem;display:grid;gap:.5rem;align-content:start}
+.bk:nth-child(2){border-color:var(--yellow)}.bk b{font-family:var(--display);font-size:1.8rem;text-transform:uppercase;line-height:1}.bk .got{display:flex;flex-wrap:wrap;gap:.35rem}.bk .got span{background:var(--navy);color:var(--cream);border-radius:999px;padding:.15rem .6rem;font-size:.9rem;font-weight:700}
+.bk:nth-child(2) .got span{background:var(--yellow);color:var(--navy)}.bk:nth-child(3) .got span{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;margin:0 0 .8rem;max-width:780px}.q legend{font-weight:700;padding:0 .3rem}.q .sit{margin:.2rem 0 .6rem;font-weight:600}
+.qo{display:block;width:100%;text-align:left;font:inherit;font-size:1.1rem;font-family:var(--italic);font-style:italic;border:2px solid var(--fg);background:var(--card);color:var(--fg);border-radius:12px;padding:.7rem .9rem;margin:.4rem 0;cursor:pointer;min-height:3rem}
+.qo.sel{outline:3px solid var(--yellow);outline-offset:1px;background:#FFF3C4;color:var(--navy)}.qo.bien{background:var(--navy);color:var(--cream);border-color:var(--navy)}.qo.mal{border-color:var(--red);text-decoration:line-through;text-decoration-color:var(--red);opacity:.8}
+.result{background:var(--navy);color:var(--cream);border-radius:20px;padding:1.3rem 1.4rem;max-width:780px;margin-top:1rem;display:grid;gap:.5rem}.result h4{margin:0;font-family:var(--display);font-size:2.4rem;text-transform:uppercase;line-height:1}.result p{margin:0}.result ul{margin:.2rem 0 0;padding-left:1.1rem}
+.result .big{font-family:var(--display);font-size:3.4rem;line-height:1;color:var(--yellow)}
+@media (max-width:760px){.gal li{grid-template-columns:96px 1fr}}
+</style></head><body>
+<header class="wrap top"><a class="brand" href="../../"><span class="badge" aria-hidden="true">MM</span><span>MMercedesEnglish</span></a><a class="brand" href="../">Todos los tips</a><span class="pill">Beginner Tips</span></header>
+<main>
+<section class="wrap hero"><div><h1><span class="mark">Fun</span> o <span class="mark">Funny</span></h1><p class="lede">Suenan parecido y se escriben casi igual, pero hablan de cosas distintas: disfrutar y reír.</p></div><div><div class="phone"><video src="reel.mp4" poster="reel.jpg" controls playsinline preload="none" aria-label="Tarjeta animada de la lección"></video></div></div></section>
+
+<section class="wrap more"><div class="sec-h"><span class="num">1</span><h2>La clave</h2></div><p class="lede2">Pregúntate qué pasa contigo. Si lo disfrutas, es fun. Si te da risa, es funny. Algo puede ser una cosa sin ser la otra.</p>
+<div class="concepts"><article class="cpt "><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g class="gira" style="transform-origin:100px 80px" stroke="#FFD23F" stroke-width="8" stroke-linecap="round"><line x1="158.0" y1="80.0" x2="174.0" y2="80.0"/><line x1="146.9" y1="114.1" x2="159.9" y2="123.5"/><line x1="117.9" y1="135.2" x2="122.9" y2="150.4"/><line x1="82.1" y1="135.2" x2="77.1" y2="150.4"/><line x1="53.1" y1="114.1" x2="40.1" y2="123.5"/><line x1="42.0" y1="80.0" x2="26.0" y2="80.0"/><line x1="53.1" y1="45.9" x2="40.1" y2="36.5"/><line x1="82.1" y1="24.8" x2="77.1" y2="9.6"/><line x1="117.9" y1="24.8" x2="122.9" y2="9.6"/><line x1="146.9" y1="45.9" x2="159.9" y2="36.5"/></g><circle cx="100" cy="80" r="46" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5"/><circle cx="84" cy="68" r="6" fill="#0D1B3E"/><circle cx="116" cy="68" r="6" fill="#0D1B3E"/><path d="M76 90 Q100 118 124 90" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/></svg></div><div class="w">FUN</div><span class="es">divertido, diversión</span><p class="cue">Algo que disfrutas, aunque no te rías.</p><p class="truco">Fun también es sustantivo: have fun. Funny no se usa así.</p></article><article class="cpt b"><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g class="tiembla" style="transform-origin:100px 84px"><circle cx="100" cy="84" r="52" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5"/><path d="M70 70 Q80 58 90 70" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/><path d="M110 70 Q120 58 130 70" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/><path d="M68 92 Q100 140 132 92 Z" fill="#0D1B3E" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/><path d="M84 118 Q100 106 116 118 Q100 132 84 118 Z" fill="#E8798A"/></g><text x="156" y="38" font-family="Work Sans,sans-serif" font-weight="700" font-size="26" fill="#0D1B3E">ha</text></svg></div><div class="w">FUNNY</div><span class="es">gracioso</span><p class="cue">Algo o alguien que te hace reír.</p><p class="truco">Funny también puede significar «raro» (informal): This soup tastes funny.</p></article></div>
+<div class="tipcard"><span class="hand">Tip Mercedes:</span><p><span class="k ">FUN</span> es lo que disfrutas.</p><p><span class="k ">FUNNY</span> es lo que te hace reír.</p></div></section>
+
+<section class="wrap more"><div class="sec-h"><span class="num">2</span><h2>Mira cómo se usa</h2></div><p class="lede2">En cada uno, mira qué pasa contigo: ¿disfrutas o te ríes?</p><h3 class="gal-h a"><i></i>FUN</h3><ul class="gal"><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><path d="M48 136 L98 36 L148 136 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5" stroke-linejoin="round"/><path d="M62 112 H134 M76 84 H120" stroke="#0D1B3E" stroke-width="5"/><circle cx="98" cy="30" r="9" fill="#0D1B3E"/><g class="confeti"><circle cx="30" cy="40" r="6" fill="#0D1B3E"/><rect x="164" y="56" width="12" height="12" rx="2" fill="#FFD23F" stroke="#0D1B3E" stroke-width="3" transform="rotate(20 170 62)"/><circle cx="170" cy="112" r="6" fill="#0D1B3E"/><rect x="24" y="96" width="12" height="12" rx="2" fill="#FFD23F" stroke="#0D1B3E" stroke-width="3"/></g></svg></div><div><span class="sen">The roller coaster was <span class="k ">fun</span>.</span><span class="situ">Te encantó, y quizá gritaste más que reíste.</span><button class="listen" type="button" data-a="e1" aria-label="Listen to example 1">▶ <span>Listen</span></button><audio id="e1" src="ejemplo-1.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g class="gira" style="transform-origin:100px 80px" stroke="#FFD23F" stroke-width="8" stroke-linecap="round"><line x1="158.0" y1="80.0" x2="174.0" y2="80.0"/><line x1="146.9" y1="114.1" x2="159.9" y2="123.5"/><line x1="117.9" y1="135.2" x2="122.9" y2="150.4"/><line x1="82.1" y1="135.2" x2="77.1" y2="150.4"/><line x1="53.1" y1="114.1" x2="40.1" y2="123.5"/><line x1="42.0" y1="80.0" x2="26.0" y2="80.0"/><line x1="53.1" y1="45.9" x2="40.1" y2="36.5"/><line x1="82.1" y1="24.8" x2="77.1" y2="9.6"/><line x1="117.9" y1="24.8" x2="122.9" y2="9.6"/><line x1="146.9" y1="45.9" x2="159.9" y2="36.5"/></g><circle cx="100" cy="80" r="46" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5"/><circle cx="84" cy="68" r="6" fill="#0D1B3E"/><circle cx="116" cy="68" r="6" fill="#0D1B3E"/><path d="M76 90 Q100 118 124 90" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/></svg></div><div><span class="sen">We had <span class="k ">fun</span> when we played cards.</span><span class="situ">Disfrutas el momento con otros.</span></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><circle cx="150" cy="40" r="14" fill="#FFD23F" stroke="#0D1B3E" stroke-width="4"/><path d="M14 132 L66 52 L102 100 L128 70 L186 132 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5" stroke-linejoin="round"/><path d="M54 70 L66 52 L78 70 L70 66 L66 72 L62 66 Z" fill="#fff"/></svg></div><div><span class="sen">Camping is a <span class="k ">fun</span> weekend plan.</span><span class="situ">Un plan que disfrutas.</span><button class="listen" type="button" data-a="e3" aria-label="Listen to example 3">▶ <span>Listen</span></button><audio id="e3" src="ejemplo-3.m4a" preload="none"></audio></div></li></ul><h3 class="gal-h b"><i></i>FUNNY</h3><ul class="gal"><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g class="tiembla" style="transform-origin:100px 84px"><circle cx="100" cy="84" r="52" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5"/><path d="M70 70 Q80 58 90 70" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/><path d="M110 70 Q120 58 130 70" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/><path d="M68 92 Q100 140 132 92 Z" fill="#0D1B3E" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/><path d="M84 118 Q100 106 116 118 Q100 132 84 118 Z" fill="#E8798A"/></g><text x="156" y="38" font-family="Work Sans,sans-serif" font-weight="700" font-size="26" fill="#0D1B3E">ha</text></svg></div><div><span class="sen">My dad tells really <span class="k b">funny</span> jokes.</span><span class="situ">Lo que cuenta te da risa.</span><button class="listen" type="button" data-a="e4" aria-label="Listen to example 4">▶ <span>Listen</span></button><audio id="e4" src="ejemplo-4.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g class="tiembla" style="transform-origin:100px 84px"><circle cx="100" cy="84" r="52" fill="#FFD23F" stroke="#0D1B3E" stroke-width="5"/><path d="M70 70 Q80 58 90 70" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/><path d="M110 70 Q120 58 130 70" fill="none" stroke="#0D1B3E" stroke-width="6" stroke-linecap="round"/><path d="M68 92 Q100 140 132 92 Z" fill="#0D1B3E" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/><path d="M84 118 Q100 106 116 118 Q100 132 84 118 Z" fill="#E8798A"/></g><text x="156" y="38" font-family="Work Sans,sans-serif" font-weight="700" font-size="26" fill="#0D1B3E">ha</text></svg></div><div><span class="sen">The baby&#x27;s laugh is so <span class="k b">funny</span>.</span><span class="situ">Te contagia la risa.</span><button class="listen" type="button" data-a="e5" aria-label="Listen to example 5">▶ <span>Listen</span></button><audio id="e5" src="ejemplo-5.m4a" preload="none"></audio></div></li><li><div class="ill"><svg viewBox="0 0 200 160" role="img" aria-hidden="true" focusable="false"><g transform="translate(56 96) scale(1.3)"><circle cx="0" cy="-22" r="16" fill="#0D1B3E"/><path d="M-28 30 C-28 -2 28 -2 28 30 Z" fill="#0D1B3E"/></g><g class="pop"><g transform="translate(96 24) scale(1.0)"><path d="M0 0 H70 Q84 0 84 14 V38 Q84 52 70 52 H22 L6 68 L10 52 H0 Q-14 52 -14 38 V14 Q-14 0 0 0 Z" fill="#FFD23F" stroke="#0D1B3E" stroke-width="4" stroke-linejoin="round"/><text x="35.0" y="36.08" text-anchor="middle" font-family="Work Sans,sans-serif" font-weight="700" font-size="28" fill="#0D1B3E">Hello</text></g></g></svg></div><div><span class="sen">She&#x27;s <span class="k b">funny</span>, so everyone loves her stories.</span><span class="situ">Una persona que hace reír.</span><button class="listen" type="button" data-a="e6" aria-label="Listen to example 6">▶ <span>Listen</span></button><audio id="e6" src="ejemplo-6.m4a" preload="none"></audio></div></li></ul></section>
+
+<section class="wrap more" id="practica"><div class="sec-h"><span class="num">3</span><h2>Your turn</h2></div>
+<p class="lede2">Five exercises to check that you got it. No translating: you choose, spot errors, write, sort and finish with a mini test. Every answer comes with a short explanation in Spanish.</p>
+<ul class="tracker" aria-label="Your progress"><li data-k="elegir">1 Choose</li><li data-k="detective">2 Detective</li><li data-k="escribe">3 Write</li><li data-k="clasifica">4 Sort</li><li data-k="examen">5 Mini test</li></ul>
+
+<div class="ejb"><h3>1 · Choose the word</h3><p class="ins">Choose fun or funny. Think about what the sentence describes.</p><div id="ej-elegir"></div></div>
+<div class="ejb"><h3>2 · Error detective</h3><p class="ins">Every sentence has one mistake. Find it: tap the wrong word, then choose how to fix it.</p><div id="ej-detective"></div></div>
+<div class="ejb"><h3>3 · Write the word</h3><p class="ins">No options this time: type the missing word. If you get stuck, ask for a hint.</p><div id="ej-escribe"></div></div>
+<div class="ejb"><h3>4 · Sort it out</h3><p class="ins">Do you enjoy it (fun) or does it make you laugh (funny)? Tap a word, then tap its box.</p><div id="ej-clasifica"></div></div>
+<div class="ejb"><h3>5 · Mini test</h3><p class="ins">Six real-life situations. Choose the correct sentence for each one, then check at the end. With 5 or more correct, you have got the difference.</p><div id="ej-examen"></div></div>
+<div class="result" id="final" hidden><h4>You finished all five!</h4><p>How you did on the first try:</p><ul></ul><p>If one exercise was hard, go back to exercise 1 and take another test.</p></div>
+</section>
+
+<section class="wrap"><div class="invite"><h2>¿Lo practicamos en vivo?</h2><p>En mis clases por Zoom practicas estas diferencias conmigo, con ejemplos de tu día a día.</p><a class="cta" href="../../#programa">Conoce mis clases</a></div></section>
+</main>
+<footer class="wrap"><div class="tl">Tiny Tips, Big Progress</div></footer>
+<script type="application/json" id="lec">{"elegir": [{"f": "Our trip to the beach was so ___.", "ok": "fun", "o": ["fun", "funny"], "why": "Disfrutaste el viaje: fun."}, {"f": "That comedian is very ___.", "ok": "funny", "o": ["fun", "funny"], "why": "Un comediante te hace reír: funny."}, {"f": "Have ___ at the party!", "ok": "fun", "o": ["fun", "funny"], "why": "Have fun es una expresión fija (¡diviértete!)."}, {"f": "I laughed a lot because the video was ___.", "ok": "funny", "o": ["fun", "funny"], "why": "Te reíste: funny."}, {"f": "Bowling is a ___ game for the whole family.", "ok": "fun", "o": ["fun", "funny"], "why": "Un juego que disfrutan: fun."}, {"f": "Your joke was so ___!", "ok": "funny", "o": ["fun", "funny"], "why": "Un chiste busca la risa: funny."}, {"f": "Dancing with friends is really ___.", "ok": "fun", "o": ["fun", "funny"], "why": "Es una actividad que disfrutas."}, {"f": "My little brother makes ___ faces.", "ok": "funny", "o": ["fun", "funny"], "why": "Las caras dan risa: funny."}], "detective": [{"f": "We had a lot of funny at the park.", "err": "funny", "fix": "fun", "o": ["fun", "funnier", "laugh"], "why": "Después de a lot of necesitas el sustantivo fun: a lot of fun."}, {"f": "This comedian isn't fun at all, nobody laughs.", "err": "fun", "fix": "funny", "o": ["funny", "funnier", "funs"], "why": "Si lo que buscas es que la gente se ría, es funny."}, {"f": "Playing soccer with friends is funny.", "err": "funny", "fix": "fun", "o": ["fun", "funnier", "laugh"], "why": "Jugar fútbol con amigos se disfruta, no da risa: fun."}, {"f": "He told a very fun joke.", "err": "fun", "fix": "funny", "o": ["funny", "funs", "funnily"], "why": "Un chiste hace reír: funny joke."}, {"f": "Have funny at the concert!", "err": "funny", "fix": "fun", "o": ["fun", "funnier", "laugh"], "why": "La expresión es have fun: ¡diviértete!"}], "escribe": [{"f": "Learning English with friends is ___.", "ok": ["fun"], "hint": "Lo disfrutas.", "why": "Una actividad que disfrutas es fun."}, {"f": "She is so ___ that we can't stop laughing.", "ok": ["funny"], "hint": "Hace reír.", "why": "Hace reír: funny."}, {"f": "We always have ___ on Sundays.", "ok": ["fun"], "hint": "Have + sustantivo.", "why": "Have fun: diversión."}, {"f": "That cartoon is very ___; my kids can't stop laughing.", "ok": ["funny"], "hint": "Los niños se ríen.", "why": "Da risa: funny."}, {"f": "Playing board games is ___, even if nobody laughs.", "ok": ["fun"], "hint": "Se disfruta aunque nadie se ría.", "why": "Disfrutar sin risa: fun."}], "clasifica": {"cajas": ["FUN", "FUNNY"], "pista": "Piensa: ¿lo disfrutas (fun) o te hace reír (funny)?", "items": [{"t": "a roller coaster", "b": 0}, {"t": "a day at the beach", "b": 0}, {"t": "a board game", "b": 0}, {"t": "a dance class", "b": 0}, {"t": "a water park", "b": 0}, {"t": "a joke", "b": 1}, {"t": "a comedian", "b": 1}, {"t": "a silly face", "b": 1}, {"t": "a stand-up show", "b": 1}]}, "examen": [{"sit": "You tell a friend you had a great time on a hike.", "o": ["The hike was fun.", "The hike was funny."], "why": "Disfrutaste la excursión: fun.", "rep": "Repasa: fun es lo que disfrutas."}, {"sit": "A joke made you laugh.", "o": ["That joke is funny.", "That joke is fun."], "why": "Un chiste busca la risa: funny.", "rep": "Repasa: funny es lo que te hace reír."}, {"sit": "You wish someone a good time at their party.", "o": ["Have fun!", "Have funny!"], "why": "La expresión fija es have fun.", "rep": "Repasa: fun también es sustantivo (have fun, a lot of fun)."}, {"sit": "Your brother makes faces that make you laugh.", "o": ["His faces are funny.", "His faces are fun."], "why": "Las caras te hacen reír: funny.", "rep": "Repasa: funny es lo que te hace reír."}, {"sit": "You talk about a dance class you enjoy.", "o": ["Dance class is fun.", "Dance class is funny."], "why": "Disfrutas la clase: fun.", "rep": "Repasa: una actividad que disfrutas es fun."}, {"sit": "The soup has a strange taste.", "o": ["This soup tastes funny.", "This soup tastes fun."], "why": "Funny también significa «raro» (informal).", "rep": "Repasa: funny también puede significar «raro»."}], "palabras": ["fun", "funny"]}</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('lec').textContent);
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).toLowerCase().replace(/[.,!?¿¡"“”']/g,' ').replace(/\s+/g,' ').trim()}
+var pills={};[].slice.call(document.querySelectorAll('.tracker li')).forEach(function(l){pills[l.dataset.k]=l});
+var score={};
+function done(k,txt){if(pills[k])pills[k].classList.add('ok');score[k]=txt;
+ var all=Object.keys(pills).every(function(x){return pills[x].classList.contains('ok')});if(all)final()}
+function fb(p,ok,msg,why){p.className='fb '+(ok?'si':'no');p.textContent='';p.appendChild(document.createTextNode((ok?'✓ ':'✗ ')+msg));if(why){var s=el('small',null,why);p.appendChild(s)}}
+
+/* 1. Elige */
+(function(){var root=document.getElementById('ej-elegir'),ul=el('ul','items'),n=D.elegir.length,got=0,first=0;var st=el('p','fb');st.setAttribute('aria-live','polite');
+ D.elegir.forEach(function(it){var li=el('li'),p=el('p','fr'),parts=it.f.split('___');p.appendChild(document.createTextNode(parts[0]));var g=el('span','gap','\u00a0');p.appendChild(g);p.appendChild(document.createTextNode(parts[1]||''));
+  var ops=el('div','ops'),f=el('p','fb');f.setAttribute('aria-live','polite');var miss=false,fin=false;
+  (it.o||D.palabras).forEach(function(w){var b=el('button','opt',w);b.type='button';b.addEventListener('click',function(){if(fin||b.classList.contains('mal'))return;
+   if(w===it.ok){fin=true;b.classList.add('bien');g.textContent=w;fb(f,true,'Correct.',it.why);got++;if(!miss)first++;[].slice.call(ops.children).forEach(function(x){x.disabled=true});
+    st.textContent=got===n?'Done! First try: '+first+' of '+n+'.':got+' of '+n+'.';if(got===n)done('elegir',first+' of '+n+' on the first try')}
+   else{miss=true;b.classList.add('mal');fb(f,false,'Not yet. Think about the rule and try again.')}});ops.appendChild(b)});
+  li.appendChild(p);li.appendChild(ops);li.appendChild(f);ul.appendChild(li)});
+ root.appendChild(ul);root.appendChild(st)})();
+
+/* 2. Detective */
+(function(){var root=document.getElementById('ej-detective'),ul=el('ul','items'),n=D.detective.length,got=0,first=0;var st=el('p','fb');st.setAttribute('aria-live','polite');
+ D.detective.forEach(function(it){var li=el('li'),q=el('p','dq','Tap the wrong word.'),toks=el('div','toks dtoks'),extra=el('div','ops'),f=el('p','fb'),fin=false,miss=false;f.setAttribute('aria-live','polite');
+  function ok(msg){fin=true;got++;if(!miss)first++;fb(f,true,msg,it.why);extra.innerHTML='';q.textContent='';[].slice.call(toks.children).forEach(function(x){x.disabled=true});
+   st.textContent=got===n?'Done! First try: '+first+' of '+n+'.':got+' of '+n+'.';if(got===n)done('detective',first+' of '+n+' on the first try')}
+  it.f.split(' ').forEach(function(w){var clean=w.replace(/[.,!?]/g,'');var b=el('button','tok',w);b.type='button';
+   b.addEventListener('click',function(){if(fin||b.classList.contains('mal')||b.classList.contains('sel'))return;
+    if(clean.toLowerCase()===it.err.toLowerCase()){b.classList.add('sel');extra.innerHTML='';q.textContent='How do you fix it?';fb(f,true,'There it is.');
+     it.o.forEach(function(o){var c=el('button','opt',o);c.type='button';c.addEventListener('click',function(){if(fin||c.classList.contains('mal'))return;if(o===it.fix){c.classList.add('bien');ok('Well done: '+it.fix+'.')}else{miss=true;c.classList.add('mal');fb(f,false,'That is not the fix. Try another.')}});extra.appendChild(c)})}
+    else{miss=true;b.classList.add('mal');fb(f,false,'That word is fine. Look for another one.')}});toks.appendChild(b)});
+  li.appendChild(q);li.appendChild(toks);li.appendChild(extra);li.appendChild(f);ul.appendChild(li)});
+ root.appendChild(ul);root.appendChild(st)})();
+
+/* 3. Escribe */
+(function(){var root=document.getElementById('ej-escribe'),ul=el('ul','items'),n=D.escribe.length,got=0,first=0;var st=el('p','fb');st.setAttribute('aria-live','polite');
+ D.escribe.forEach(function(it){var li=el('li'),p=el('p','fr'),parts=it.f.split('___');p.appendChild(document.createTextNode(parts[0]));var g=el('span','gap','\u00a0');p.appendChild(g);p.appendChild(document.createTextNode(parts[1]||''));
+  var wr=el('div','wr'),inp=el('input','inp');inp.type='text';inp.autocomplete='off';inp.autocapitalize='off';inp.spellcheck=false;inp.setAttribute('aria-label','Type the missing word');
+  var b=el('button','btn pri','Check');b.type='button';var h=el('button','btn','Give me a hint');h.type='button';var f=el('p','fb');f.setAttribute('aria-live','polite');var fin=false,miss=false;
+  function check(){if(fin)return;var v=norm(inp.value);if(!v){fb(f,false,'Type a word first.');return}
+   if(it.ok.some(function(a){return norm(a)===v})){fin=true;g.textContent=it.ok[0];fb(f,true,'Correct.',it.why);inp.disabled=b.disabled=h.disabled=true;got++;if(!miss)first++;
+    st.textContent=got===n?'Done! First try: '+first+' of '+n+'.':got+' of '+n+'.';if(got===n)done('escribe',first+' of '+n+' on the first try')}
+   else{miss=true;fb(f,false,'Not yet. Check the rule and try again.')}}
+  b.addEventListener('click',check);inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();check()}});
+  h.addEventListener('click',function(){miss=true;fb(f,false,'Hint: '+it.hint)});
+  wr.appendChild(inp);wr.appendChild(b);wr.appendChild(h);li.appendChild(p);li.appendChild(wr);li.appendChild(f);ul.appendChild(li)});
+ root.appendChild(ul);root.appendChild(st)})();
+
+/* 4. Clasifica */
+(function(){var root=document.getElementById('ej-clasifica'),C=D.clasifica,pool=el('div','pool'),bks=el('div','bks'),st=el('p','fb');st.setAttribute('aria-live','polite');
+ var sel=null,got=0,n=C.items.length,miss={};
+ shuf(C.items).forEach(function(it){var c=el('button','chip',it.t);c.type='button';c.addEventListener('click',function(){if(c.disabled)return;if(sel)sel.classList.remove('sel');sel=c;c.classList.add('sel');c._it=it;st.className='fb';st.textContent='Now tap the box where it goes.'});pool.appendChild(c)});
+ C.cajas.forEach(function(name,i){var b=el('button','bk');b.type='button';b.appendChild(el('b',null,name));var got_=el('div','got');b.appendChild(got_);
+  b.addEventListener('click',function(){if(!sel)return;var it=sel._it,chip=sel;
+   if(it.b===i){var s=el('span',null,it.t);got_.appendChild(s);chip.disabled=true;chip.style.display='none';chip.classList.remove('sel');sel=null;got++;fb(st,true,'Good: '+it.t+' goes with '+name+'.');
+    if(got===n){var fm=Object.keys(miss).length;st.className='fb si';st.textContent='✓ Done! First try: '+(n-fm)+' of '+n+'.';done('clasifica',(n-fm)+' of '+n+' on the first try')}}
+   else{miss[it.t]=1;chip.classList.remove('shake');void chip.offsetWidth;chip.classList.add('shake');fb(st,false,'Not that one. '+C.pista)}});bks.appendChild(b)});
+ root.appendChild(pool);root.appendChild(bks);root.appendChild(st)})();
+
+/* 5. Mini examen */
+(function(){var root=document.getElementById('ej-examen'),Q=D.examen,form=el('div'),chosen={},qs=[];
+ function build(){form.innerHTML='';chosen={};qs=[];res.innerHTML='';btn.disabled=true;
+  Q.forEach(function(q,qi){var fs=el('fieldset','q'),lg=el('legend',null,'Question '+(qi+1));fs.appendChild(lg);fs.appendChild(el('p','sit',q.sit));
+   var fbp=el('p','fb');fbp.setAttribute('aria-live','polite');var btns=[];
+   shuf(q.o.map(function(t,i){return{t:t,ok:i===0}})).forEach(function(o){var b=el('button','qo',o.t);b.type='button';b._ok=o.ok;btns.push(b);
+    b.addEventListener('click',function(){if(fs.dataset.locked)return;btns.forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');chosen[qi]=b;btn.disabled=Object.keys(chosen).length<Q.length});fs.appendChild(b)});
+   fs.appendChild(fbp);fs._btns=btns;fs._fb=fbp;qs.push(fs);form.appendChild(fs)})}
+ var btn=el('button','btn pri','Check my test');btn.type='button';btn.disabled=true;var res=el('div');res.setAttribute('aria-live','polite');
+ btn.addEventListener('click',function(){var right=0,wrong=[];
+  qs.forEach(function(fs,qi){fs.dataset.locked='1';var c=chosen[qi],ok=c._ok;if(ok)right++;else wrong.push(Q[qi]);
+   fs._btns.forEach(function(b){b.classList.remove('sel');if(b._ok)b.classList.add('bien');else if(b===c)b.classList.add('mal')});
+   fb(fs._fb,ok,ok?'Correct.':'The correct one is highlighted.',Q[qi].why)});
+  btn.disabled=true;res.innerHTML='';var box=el('div','result');var need=Math.ceil(Q.length*0.8);
+  box.appendChild(el('div','big',right+' / '+Q.length));
+  box.appendChild(el('h4',null,right>=need?'You have got the difference!':'Almost: review and try again'));
+  if(wrong.length){box.appendChild(el('p',null,'To review:'));var u=el('ul');var seen={};wrong.forEach(function(q){if(!seen[q.rep]){seen[q.rep]=1;u.appendChild(el('li',null,q.rep))}});box.appendChild(u)}
+  else box.appendChild(el('p',null,'All correct on the first try.'));
+  var again=el('button','btn','Take another test');again.type='button';again.addEventListener('click',function(){build()});box.appendChild(again);res.appendChild(box);
+  done('examen',right+' of '+Q.length);box.scrollIntoView({behavior:'smooth',block:'nearest'})});
+ root.appendChild(form);root.appendChild(btn);root.appendChild(res);build();
+})();
+
+[].slice.call(document.querySelectorAll('.listen')).forEach(function(b){var a=document.getElementById(b.dataset.a),sp=b.querySelector('span');
+ b.addEventListener('click',function(){[].slice.call(document.querySelectorAll('audio')).forEach(function(x){if(x!==a){x.pause();x.currentTime=0}});if(a.paused){a.play()}else{a.pause()}});
+ a.addEventListener('play',function(){sp.textContent='Pause'});a.addEventListener('pause',function(){sp.textContent='Listen'});a.addEventListener('ended',function(){sp.textContent='Listen'})});
+function final(){var f=document.getElementById('final');if(!f||f.dataset.on)return;f.dataset.on='1';f.hidden=false;
+ var u=f.querySelector('ul');['elegir','detective','escribe','clasifica','examen'].forEach(function(k){if(score[k]){var l=el('li',null,pills[k].textContent.replace(/^✓ /,'')+': '+score[k]);u.appendChild(l)}})}
+})();
+</script>
+</body></html>
