@@ -90,3 +90,14 @@ Para incorporar sus grabaciones:
 6. Las ayudas de pronunciación y las frases suenan naturales.
 7. Ninguna tarea depende de un canal que no existe.
 8. El mensaje final dice qué no se pudo verificar y qué falta publicar.
+
+## Reels de `tips/`: tarjetas con profundidad 3D
+Desde dic 2026, toda tarjeta gráfica de un reel (ficha DO/MAKE, chips de palabras) sale con profundidad 3D y paralaje, hecha con `tools/reels/`:
+```bash
+node tools/reels/render.mjs tarjetas.json salida/
+```
+- `tarjetas.json`: lista de tarjetas. Ficha: `{"nombre","tipo":"ficha","palabra","glosa","duracion"}`. Chips: `{"nombre","tipo":"chips","palabras":[...],"marcar":[índices en amarillo],"duracion"}`.
+- Sale un MP4 por tarjeta (720×1280, 30 fps) que entra al plan del montaje como `"tipo": "animacion"`.
+- Tres planos bajo una cámara que deriva: luz cálida al fondo, tarjeta en medio con canto y sombra en el piso, destellos amarillos desenfocados delante.
+- La toma de cámara de Mercedes no lleva efecto 3D, paralaje ni mapa de profundidad: la deformaría. Solo el zoom puntual que ya permite el montaje.
+- Solo colores y fuentes de marca. Ningún destello pasa por detrás de un texto.
