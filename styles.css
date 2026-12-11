@@ -30,3 +30,7 @@
 input[type=email],input[type=text],textarea,.radio-choice,.answer{border-color:#72798B}
 @media(min-width:701px) and (max-width:760px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-copy{max-width:570px}.hero h1{font-size:6rem}.hero-visual{height:540px;min-height:0;max-width:480px;margin-inline:auto}}
 @media(max-width:700px){.hero-lede{font-size:.95rem}.method-step p,.practice-heading>.lede,.plan>p:not(.price),.other-options p:not(.eyebrow),.about-grid>div>p:not(.eyebrow):not(.mercedes-signature),.faq summary,.faq details p{font-size:.9rem}.plan ul{font-size:.88rem}.contact .lede{font-size:.95rem}}
+/* Scrollytelling en «La forma MMercedesEnglish»: resalta el paso del centro de la pantalla y llena una línea. Solo con JS y sin movimiento reducido. */
+.method-steps.story{position:relative}.method-steps.story:before,.method-steps.story:after{content:"";position:absolute;left:-26px;top:0;width:1px;pointer-events:none}.method-steps.story:before{bottom:0;background:var(--light-line)}.method-steps.story:after{width:2px;margin-left:-.5px;height:calc(100% * var(--progress,0));background:var(--yellow)}.method-steps.story .method-step{transition:opacity .45s ease}.method-steps.story .method-step:not(.active){opacity:.38}
+@media(max-width:700px){.method-steps.story:before,.method-steps.story:after{left:-12px}}
+@media print{.method-steps.story .method-step{opacity:1}.method-steps.story:before,.method-steps.story:after{display:none}}

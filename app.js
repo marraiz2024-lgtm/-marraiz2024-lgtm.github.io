@@ -35,4 +35,22 @@
     const start=()=>import('./assets/scene.js').catch(()=>{/* Static illustration remains visible. */});
     if('requestIdleCallback'in window)requestIdleCallback(start,{timeout:2500});else setTimeout(start,1000);
   }
+  // Scrollytelling en «La forma MMercedesEnglish»: el paso del centro de la pantalla queda resaltado y la línea avanza. Sin efecto con movimiento reducido.
+  const story=$('.method-steps'),storySteps=$$('.method-step');
+  if(story&&storySteps.length&&!reduced.matches&&!requestedReduced){
+    story.classList.add('story');
+    let storyQueued=false;
+    const updateStory=()=>{
+      storyQueued=false;
+      const mid=innerHeight*.55;let active=0;
+      storySteps.forEach((step,i)=>{if(step.getBoundingClientRect().top<=mid)active=i;});
+      storySteps.forEach((step,i)=>step.classList.toggle('active',i===active));
+      const box=story.getBoundingClientRect();
+      story.style.setProperty('--progress',Math.min(1,Math.max(0,(mid-box.top)/box.height)).toFixed(3));
+    };
+    const queueStory=()=>{if(!storyQueued){storyQueued=true;requestAnimationFrame(updateStory);}};
+    addEventListener('scroll',queueStory,{passive:true});
+    addEventListener('resize',queueStory);
+    updateStory();
+  }
 })();
